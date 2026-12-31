@@ -1,6 +1,6 @@
 # Python Tutorial
 
-A practical, English-language Python course for beginners and returning developers. Learn by reading short lessons, running examples, and building a small command-line project.
+A practical Python course for beginners and returning developers. Learn by reading short lessons, running examples, and building a small command-line project.
 
 ## Start here
 
