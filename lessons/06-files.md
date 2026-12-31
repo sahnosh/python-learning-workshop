@@ -25,3 +25,23 @@ Expected output or result: Hello.
 Write a function that reads a text file and returns its line count.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## JSON and error handling
+
+```python
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+with TemporaryDirectory() as folder:
+    path = Path(folder) / "settings.json"
+    path.write_text(json.dumps({"theme": "light"}), encoding="utf-8")
+    try:
+        settings = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"Could not read settings: {exc}")
+    else:
+        print(settings["theme"])
+```
+
+The `else` block runs when the try block succeeds. JSON represents objects, arrays, strings, numbers, booleans and null. A decoded object may still have unexpected fields or types, so check data before relying on its shape.

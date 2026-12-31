@@ -26,3 +26,22 @@ Expected output or result: One passing test.
 Add a test for an empty list average using examples/basics.py.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## Arrange, act, assert
+
+```python
+import unittest
+
+def double(value):
+    return value * 2
+
+class DoubleTests(unittest.TestCase):
+    def test_negative(self):
+        result = double(-3)
+        self.assertEqual(result, -6)
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+Name tests after the behavior they verify. Use temporary directories for file tests so they do not change real user data. Test edge cases such as empty input, zero and invalid values. A failing test should make the expected behavior clear.

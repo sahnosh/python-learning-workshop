@@ -22,3 +22,26 @@ Expected output or result: Hello, Ada!.
 Write a function that returns the larger of two numbers.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## Arguments and scope
+
+```python
+def total(prices, *, discount=0.0):
+    return sum(prices) * (1 - discount)
+
+print(total([10, 20], discount=0.1))
+```
+
+The asterisk makes `discount` keyword-only. Local variables normally exist within the function call. A function without an explicit return returns `None`. Use `*args` for extra positional arguments and `**kwargs` for extra keyword arguments when an interface needs them.
+
+## Mutable defaults
+
+```python
+def collect(value, items=None):
+    if items is None:
+        items = []
+    items.append(value)
+    return items
+```
+
+This creates a fresh list for each call that omits `items`. Add a docstring explaining behavior when the function is not self-explanatory.

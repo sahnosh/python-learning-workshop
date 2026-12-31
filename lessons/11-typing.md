@@ -22,3 +22,14 @@ Expected output or result: Ada.
 Annotate a function that counts strings in a list.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## More useful annotations
+
+```python
+from collections.abc import Iterable
+
+def total(values: Iterable[float]) -> float:
+    return sum(values, 0.0)
+```
+
+Accept an iterable when the function only needs to loop over its argument. Use `dict[str, int]` for a mapping with string keys and integer values. Annotate return types and optional values where they clarify the interface. A type checker can flag mismatches before execution.

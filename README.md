@@ -22,6 +22,7 @@ No third-party packages are required. Run commands from the repository root.
 | Core Python | [04 Collections](lessons/04-collections.md) · [05 Functions](lessons/05-functions.md) · [06 Files and exceptions](lessons/06-files.md) |
 | Design | [07 Modules and environments](lessons/07-modules.md) · [08 Classes](lessons/08-classes.md) · [09 Testing](lessons/09-testing.md) |
 | Beyond basics | [10 Iteration](lessons/10-iteration.md) · [11 Type hints](lessons/11-typing.md) · [12 Concurrency](lessons/12-concurrency.md) |
+| Applied Python | [13 Databases](lessons/13-databases.md) · [14 Tabular data](lessons/14-data-processing.md) · [15 Standard library](lessons/15-standard-library.md) · [16 Debugging and style](lessons/16-debugging-style.md) |
 | Practice | [Capstone](projects/task_tracker/README.md) · [Solutions](solutions/README.md) |
 
 For each lesson, predict the output before running the example. Complete the exercise without looking at the solution, then write a test for your result.

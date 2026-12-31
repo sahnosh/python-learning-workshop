@@ -23,3 +23,19 @@ Expected output or result: [0, 1, 4, 9].
 Write a generator that yields even numbers below a limit.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## Lazy processing
+
+```python
+from itertools import islice
+
+def count_up():
+    n = 0
+    while True:
+        yield n
+        n += 1
+
+print(list(islice(count_up(), 5)))
+```
+
+The generator retains its position between yields. An exhausted generator cannot be restarted; call the function again to create a new one. Use `next(iterator, default)` when an iterator may be empty. Avoid converting an unbounded iterator to a list.

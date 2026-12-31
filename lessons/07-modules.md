@@ -22,3 +22,11 @@ Expected output or result: 9.0.
 Create a module containing a function and import it from a second file.
 
 See the [solutions](../solutions/README.md) after trying it yourself.
+
+## Organizing a package
+
+A directory with an `__init__.py` file can be a regular package. For a package named `school`, a file `school/grades.py` can be imported with `from school.grades import average`. Run a package entry point with `python -m school` when it contains `__main__.py`.
+
+## Dependencies
+
+For a project with external dependencies, record them in project metadata or a requirements file. Create a virtual environment per project. After activation, `python -m pip --version` shows which interpreter owns pip. This course uses only the standard library.
